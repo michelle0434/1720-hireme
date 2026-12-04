@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Results | Design Wrld</title>
+  <meta name="description" content="Apply to join my design team.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/1720-hireme/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/1720-hireme/favicon.svg">
+  <link rel="shortcut icon" href="/1720-hireme/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/1720-hireme/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Design Wrld">
+  <link rel="manifest" href="/1720-hireme/site.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Apply | Design Wrld">
+  <meta property="og:description" content="Apply to join my design team.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://michelle0434.github.io/1720-hireme/">
+  <meta property="og:image" content="https://michelle0434.github.io/1720-hireme/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Design Wrld">
+  <meta property="og:logo" content="https://michelle0434.github.io/1720-hireme/images/logo.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Style sheets -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <!-- Scripts -->
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/year.js" defer></script>
+  <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+  <!-- Header (the logo includes the site name, so no span) -->
+  <header>
+    <img src="images/logo.svg" alt="Design Wrld logo" width="155" height="50">
+    <button id="hamburger" class="hamburger" aria-label="nav link button"></button>
+  </header>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <ul>
+      <li><a href="#">Candidates</a></li>
+      <li><a href="#">Employers</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About Us</a></li>
+      <li class="active"><a href="index.html">Apply</a></li>
+    </ul>
+  </nav>
+
+  <!-- Two panels -->
+  <div class="panels">
+    <section class="panel primary">
+      <p>I am a student</p>
+      <h2>Looking for a job</h2>
+      <a href="#">Learn more</a>
+    </section>
+    <section class="panel secondary">
+      <p>I am an employer</p>
+      <h2>Looking for designers</h2>
+      <a href="#">Learn more</a>
+    </section>
+  </div>
+
+  <!-- Main -->
+  <main>
+    <h1>Application Results</h1>
+
+    <!-- Form results (filled in by form.js) -->
+    <div id="results" class="results"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <section class="social">
+      <a href="https://www.linkedin.com/in/michelle-gtz/" target="_blank"><img src="images/icon-linkedin.svg" alt="LinkedIn" width="16" height="16"></a>
+      <a href="https://github.com/michelle0434" target="_blank"><img src="images/icon-github.svg" alt="GitHub" width="16" height="16"></a>
+      <a href="https://www.instagram.com/ovo.michellee/" target="_blank"><img src="images/icon-instagram.svg" alt="Instagram" width="16" height="16"></a>
+      <a href="https://pin.it/4OEB1KKZY" target="_blank"><img src="images/icon-pinterest.svg" alt="Pinterest" width="16" height="16"></a>
+    </section>
+    <p>&copy; <span id="currentyear"></span> Michelle Gutierrez | Utah Valley University</p>
+  </footer>
+</body>
+
+</html>
